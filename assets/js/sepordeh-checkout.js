@@ -1,44 +1,51 @@
-const sepordeh_settings = window.wc.wcSettings.getSetting("WC_SpDeh_data", {});
+(function (wc, wp) {
+  'use strict';
 
-const sepordeh_label =
-  window.wp.htmlEntities.decodeEntities(sepordeh_settings.title) ||
-  window.wp.i18n.__("پرداخت آنلاین سپرده", "woocommerce");
+  var createElement = wp.element.createElement;
+  var decodeEntities = wp.htmlEntities.decodeEntities;
+  var __ = wp.i18n.__;
 
+  var settings = wc.wcSettings.getSetting('WC_SpDeh_data', {});
 
-const sepordeh_label_with_icon = window.wp.element.createElement(
-  "span",
-  {
-    style: {
-      display: "inline-flex",
-      alignItems: "center",
-      gap: "10px",
-      direction: "rtl",
+  var label =
+    decodeEntities(settings.title || '') ||
+    __('پرداخت آنلاین سپرده', 'sepordeh-woocommerce');
+
+  var description =
+    decodeEntities(settings.description || '') ||
+    __('پرداخت امن به وسیله کلیه کارت های عضو شتاب از طریق درگاه سپرده', 'sepordeh-woocommerce');
+
+  var Label = function () {
+    return createElement(
+      'span',
+      { style: { display: 'inline-flex', alignItems: 'center', gap: '10px' } },
+      // وقتی لوگو مخفی است، آدرس آن خالی است و تصویری ساخته نمی‌شود
+      settings.icon
+        ? createElement('img', {
+            src: settings.icon,
+            alt: '',
+            style: { maxHeight: '30px', width: 'auto' }
+          })
+        : null,
+      label
+    );
+  };
+
+  var Content = function () {
+    return createElement('div', null, description);
+  };
+
+  wc.wcBlocksRegistry.registerPaymentMethod({
+    name: 'WC_SpDeh',
+    label: createElement(Label),
+    content: createElement(Content),
+    edit: createElement(Content),
+    canMakePayment: function () {
+      return true;
     },
-  },
-  window.wp.element.createElement("img", {
-    src: sepordeh_settings.icon,
-    alt: sepordeh_label,
-    style: { height: "30px" },
-  }),
-  sepordeh_label,
-);
-const sepordeh_Content = () => {
-  return window.wp.htmlEntities.decodeEntities(
-    sepordeh_settings.description ||
-      "پرداخت امن به وسیله کلیه کارت های عضو شتاب از طریق درگاه سپرده"
-  );
-};
-
-// تعریف گیت‌وی پرداخت برای WooCommerce Blocks
-const Sepordeh_Block_Gateway = {
-  name: "WC_SpDeh",
-  label: sepordeh_label_with_icon,
-  content: window.wp.element.createElement(sepordeh_Content, null),
-  edit: window.wp.element.createElement(sepordeh_Content, null),
-  canMakePayment: () => true,
-  ariaLabel: sepordeh_label,
-  supports: {
-    features: sepordeh_settings.supports,
-  },
-};
-window.wc.wcBlocksRegistry.registerPaymentMethod(Sepordeh_Block_Gateway);
+    ariaLabel: label,
+    supports: {
+      features: settings.supports || ['products']
+    }
+  });
+})(window.wc, window.wp);

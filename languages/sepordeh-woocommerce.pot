@@ -1,31 +1,260 @@
-# Copyright (C) 2021 Sepordeh
-# This file is distributed under the same license as the Sepordeh payment gateway for Woocommerce plugin.
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Sepordeh payment gateway for Woocommerce 1.4.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/sepordeh-woocommerce\n"
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 20:37+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2021-05-08T07:36:36+00:00\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.2.0\n"
-"X-Domain: sepordeh-woocommerce\n"
 
-#. Plugin Name of the plugin
-msgid "Sepordeh payment gateway for Woocommerce"
+#: class-woocommerce-gateway-sepordeh.php:25
+#: class-woocommerce-gateway-sepordeh.php:90 assets/js/sepordeh-checkout.js:12
+msgid "پرداخت آنلاین سپرده"
 msgstr ""
 
-#. Description of the plugin
-msgid "This plugin adds <a href="https://sepordeh.com">Sepordeh</a> payment method for WooCommerce"
+#: class-woocommerce-gateway-sepordeh.php:26
+msgid "تنظیمات درگاه پرداخت سپرده برای افزونه فروشگاه ساز ووکامرس"
 msgstr ""
 
-#. Author of the plugin
-msgid "Sepordeh"
+#: class-woocommerce-gateway-sepordeh.php:44
+msgid "(حالت آزمایشی: پرداخت واقعی انجام نمی‌شود)"
 msgstr ""
 
-#. Author URI of the plugin
-msgid "https://sepordeh.com"
+#: class-woocommerce-gateway-sepordeh.php:56
+msgid "مرچنت کد"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:59
+msgid ""
+"مرچنت کد درگاه پرداخت سپرده را از بخش کسب‌وکارها در پنل کاربری سایت <a "
+"href=\"https://sepordeh.com\" target=\"_blank\">sepordeh.com</a> دریافت "
+"نمایید."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:64
+msgid "فعالسازی/غیرفعالسازی"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:66
+msgid "فعالسازی درگاه سپرده"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:70
+msgid "فعالسازی درگاه مستقیم"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:72
+msgid "در این حالت مستقیما به درگاه پرداخت منتقل خواهید شد"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:76
+msgid "حالت آزمایشی (Sandbox)"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:78
+msgid "فعالسازی حالت آزمایشی"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:79
+msgid ""
+"این گزینه فقط برای تست پرداخت در حالت Sandbox است. اگر وب‌سایت شما فعال و در "
+"حال دریافت پرداخت واقعی است، این گزینه را فعال نکنید."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:83
+msgid "نمایش در تسویه‌حساب"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:87
+msgid "عنوان درگاه"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:89
+msgid "عنوان درگاه که در طی خرید به مشتری نمایش داده میشود"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:94
+msgid "توضیحات درگاه"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:96
+msgid "توضیحاتی که در طی عملیات پرداخت برای درگاه نمایش داده خواهد شد"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:97 assets/js/sepordeh-checkout.js:16
+msgid "پرداخت امن به وسیله کلیه کارت های عضو شتاب از طریق درگاه سپرده"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:101
+msgid "نمایش لوگو"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:103
+msgid "نمایش لوگو در صفحه تسویه‌حساب"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:107
+msgid "لوگوی دلخواه"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:109
+msgid "اگر تصویری انتخاب نشود، لوگوی پیش‌فرض سپرده نمایش داده می‌شود."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:113
+msgid "پیام‌های پرداخت"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:117
+msgid "پیام پرداخت موفق"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:119
+msgid "شورت کد {transaction_id} کد تراکنش سپرده را نمایش می‌دهد."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:120
+msgid "با تشکر از شما . سفارش شما با موفقیت پرداخت شد ."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:123
+msgid "پیام پرداخت ناموفق"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:125
+msgid "شورت کد {fault} دلیل خطا را نمایش می‌دهد."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:126
+msgid ""
+"پرداخت شما ناموفق بوده است . لطفا مجددا تلاش نمایید یا در صورت بروز اشکال با "
+"مدیر سایت تماس بگیرید ."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:180
+msgid "انتخاب لوگو"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:181
+msgid "استفاده از این تصویر"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:185
+msgid "پیش‌نمایش لوگو"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:189
+msgid "انتخاب تصویر"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:190
+msgid "بازگشت به لوگوی پیش‌فرض"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:193
+msgid "برای اعمال تغییر لوگو، حتما دکمه «ذخیره تغییرات» را بزنید."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:214
+msgid "حالت آزمایشی"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:217
+msgid "مرچنت کد وارد نشده"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:220
+msgid "مرچنت کد ثبت شده"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:228
+msgid "ورود به سایت سپرده"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:262
+msgid "پاسخ نامعتبر از سرور سپرده"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:293
+msgid "خریدار :"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:293
+msgid "محصولات :"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:316
+msgid "خطای نامشخص"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:318
+msgid "خطا در هنگام ارسال به بانک :"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:319
+msgid "در هنگام اتصال به بانک خطای زیر رخ داده است :"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:359
+msgid "سفارش معتبر نیست ."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:367
+msgid "تراکنش انجام نشد ."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:380
+msgid ""
+"این تراکنش قبلا تایید شده اما سفارش پرداخت‌شده ثبت نشده است. لطفا با پشتیبانی "
+"تماس بگیرید."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:384
+msgid "تایید پرداخت ناموفق بود"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:395
+msgid "اطلاعات تراکنش با سفارش مطابقت ندارد. شناسه فاکتور:"
+msgstr ""
+
+#. translators: 1: invoice ID, 2: card number, 3: authority code
+#: class-woocommerce-gateway-sepordeh.php:406
+#, php-format
+msgid ""
+"پرداخت موفقیت آمیز بود .<br/> کد رهگیری : %1$s<br/> شماره کارت : %2$s<br/> "
+"شماره تراکنش : %3$s"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:412
+msgid "⚠️ پرداخت آزمایشی (Sandbox)"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:440
+msgid "خطا در هنگام بازگشت از بانک :"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:467
+msgid "درگاه سپرده در حالت آزمایشی است و پول واقعی دریافت نمی‌شود."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:469
+msgid "مرچنت کد درگاه سپرده خالی است."
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:478
+msgid "لوگوی سپرده"
+msgstr ""
+
+#: class-woocommerce-gateway-sepordeh.php:484
+msgid "تنظیمات درگاه"
 msgstr ""
