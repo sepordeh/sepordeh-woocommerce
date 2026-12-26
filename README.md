@@ -35,7 +35,7 @@ assets/js/sepordeh-checkout.js              Checkout Block script
 assets/js/admin-logo.js                     Logo picker on the settings page
 assets/css/admin.css                        Settings page styles
 assets/images/squareLogo.png                Icon in the payments list and settings header
-assets/images/logo.svg, logo.png            Gateway logo
+assets/images/logo.png			            Gateway logo
 languages/sepordeh-woocommerce.pot          Translation template (regenerate for 2.1.0)
 readme.txt                                  WordPress.org readme
 ```
